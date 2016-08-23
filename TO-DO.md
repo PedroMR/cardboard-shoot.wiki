@@ -1,0 +1,23 @@
+- Change normal enemy missiles into bombs
+- Wave spawning (non-continuous) — warning for what changes?
+- Cap number of ships visible on screen
+- Prevent drones from “sticking” to destroyed building positions
+- Expand approach angle 
+- Laser defense against drones
+    - Only when close enough!
+- New enemy: white blast (stops you from targeting for a bit if you were looking at it)
+- New enemy: big ship (takes longer to target, does more damage)
+- Visible targeting lines? (Vector3[] PathGetDrawPoints(int subdivisionsXSegment = 10))
+- More/better enemy sounds
+    - “Turn to Target”
+    - Warping out
+- Better sound for locking progress
+- Sound for lock established
+- Look at my feet
+- Missile launcher rotates slowly???
+- Big enemies requiring multiple shots???
+- Explosive bombs you can blow up mid air????? No reference for range, sphere of damage...
+- Fix positional audio (no “jumping”)
+- Console model for the menus / screens
+- “Mini-map” for enemies (hemisphere with blinking lights?
+- Enemies fall sometimes and explode destroying small buildings in the cityscape
