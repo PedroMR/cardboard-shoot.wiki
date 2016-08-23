@@ -1,3 +1,4 @@
+- Start the game in front of the player! Why doesn't recenter work anymore?
 - Change normal enemy missiles into bombs
 - Wave spawning (non-continuous) — warning for what changes?
 - Cap number of ships visible on screen
@@ -21,3 +22,29 @@
 - Console model for the menus / screens
 - “Mini-map” for enemies (hemisphere with blinking lights?
 - Enemies fall sometimes and explode destroying small buildings in the cityscape
+
+Done!
+- SFX for warping in
+- Escalating difficulty (less and less time before spawns)
+- Numbers next to targeting squares showing distance
+- Carrier shoot pattern (so drones get further away from origin)
+    - Plus multiple drones per carrier launch
+- New enemy: drones (quick target, fast to close in and explode) 
+- New enemy: carrier (takes longer to target, doesn’t move, spawns drones)
+- Visible FX for “warping in” ships
+- SFX Zooming in
+- SFX Zooming away (since less important)
+- SFX Firing weapons
+- SFX Weapons hit building
+- SFX Destroyed
+- Pause button
+- Start menu doubled and in front of player
+- floating objects/stars/clouds to give reference when looking up
+- Basic sound for enemy engine
+- Basic locking sound
+- Score display
+- Game cycle (start, finish, score, best score)
+- Visible projectiles from enemy to building target
+- Visible health on base
+- New locking circle
+- Enemy shapes
