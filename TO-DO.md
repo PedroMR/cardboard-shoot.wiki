@@ -1,7 +1,7 @@
-- Start the game in front of the player! Why doesn't recenter work anymore?
-- Change normal enemy missiles into bombs
-- Wave spawning (non-continuous) — warning for what changes?
 - Cap number of ships visible on screen
+- Wave spawning (non-continuous) 
+-— warning for what changes in the game (angle of attack, new enemy types, new tower?)
+- Change normal enemy missiles into bombs (or create point defense for them too)
 - Prevent drones from “sticking” to destroyed building positions
 - Expand approach angle 
 - Laser defense against drones
@@ -48,3 +48,4 @@ Done!
 - Visible health on base
 - New locking circle
 - Enemy shapes
+- Start the game in front of the player! Why doesn't recenter work anymore?
