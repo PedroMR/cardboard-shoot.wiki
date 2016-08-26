@@ -1,9 +1,8 @@
 - Cap number of ships visible on screen
-- Wave spawning (non-continuous) 
--— warning for what changes in the game (angle of attack, new enemy types, new tower?)
+- Wave announcement
+— warning for what changes in the game (angle of attack, new enemy types, new tower?)
 - Change normal enemy missiles into bombs (or create point defense for them too)
-- Prevent drones from “sticking” to destroyed building positions
-- Expand approach angle 
+- Option to repair building by looking at bases (good counterpoint to looking up!)
 - Laser defense against drones
     - Only when close enough!
 - New enemy: white blast (stops you from targeting for a bit if you were looking at it)
@@ -49,3 +48,6 @@ Done!
 - New locking circle
 - Enemy shapes
 - Start the game in front of the player! Why doesn't recenter work anymore?
+- Wave spawning (non-continuous) 
+- Prevent drones from “sticking” to destroyed building positions
+- Expand approach angle 
